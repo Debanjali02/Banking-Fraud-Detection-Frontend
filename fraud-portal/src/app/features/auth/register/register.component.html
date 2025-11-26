@@ -1,0 +1,15 @@
+<h2>Register User</h2>
+
+<form (ngSubmit)="onSubmit()">
+
+  <input type="text" placeholder="Username" [(ngModel)]="form.username" name="username" />
+
+  <input type="email" placeholder="Email" [(ngModel)]="form.email" name="email" />
+
+  <input type="password" placeholder="Password" [(ngModel)]="form.password" name="password" />
+
+  <button type="submit">Register</button>
+
+</form>
+
+<p>{{ message }}</p>

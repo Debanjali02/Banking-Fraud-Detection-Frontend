@@ -1,0 +1,55 @@
+<!-- Top Navbar -->
+<nav class="navbar">
+  <div class="logo">MyBank Portal</div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Accounts</a></li>
+    <li><a href="#">Transactions</a></li>
+    <li><a href="#">Fraud Check</a></li>
+    <li><a href="#">Profile</a></li>
+  </ul>
+
+  <div class="nav-buttons">
+    <button routerLink="/login" class="btn btn-primary">Login</button>
+    <router-outlet></router-outlet>
+    <button class="btn register">Register</button>
+  </div>
+</nav>
+
+<!-- Hero Banner -->
+<section class="hero">
+  <div class="title-box">
+  Welcome to MyBank Digital Portal
+  </div>
+  <p>Secure • Reliable • Fast Banking Experience</p>
+
+  <div class="hero-buttons">
+    <button class="btn primary">Login to Continue</button>
+    <button class="btn secondary">Register Now</button>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+  <div class="feature-box">
+    <h2>Account Overview</h2>
+    <p>View balance, statements and recent activity instantly.</p>
+  </div>
+
+  <div class="feature-box">
+    <h2>Fraud Detection</h2>
+    <p>AI-powered real-time transaction risk analysis.</p>
+  </div>
+
+  <div class="feature-box">
+    <h2>Money Transfer</h2>
+    <p>Send money securely within seconds.</p>
+  </div>
+
+  <div class="feature-box">
+    <h2>Profile & Security</h2>
+    <p>Manage profile, verify identity, and secure your account.</p>
+  </div>
+</section>
+<router-outlet></router-outlet>

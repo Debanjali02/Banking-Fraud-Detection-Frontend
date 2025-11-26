@@ -1,0 +1,27 @@
+/* Full-page background for Login Page */
+.login-page {
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  background-image: url('assets/bankImage2.jpg'); /* Same rule: NO slash */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Optional blurred box for the login form */
+.login-box {
+  width: 380px;
+  padding: 30px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}

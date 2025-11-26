@@ -1,0 +1,31 @@
+<div class="login-page">
+  <div class="login-box">
+    <h2>Login to MyBank</h2>
+
+    <form (ngSubmit)="onSubmit()">
+      <div>
+        <label>Email</label>
+        <input 
+          type="email"
+          [(ngModel)]="form.username"
+          name="username"
+          required
+        />
+      </div>
+
+      <div>
+        <label>Password</label>
+        <input 
+          type="password"
+          [(ngModel)]="form.password"
+          name="password"
+          required
+        />
+      </div>
+
+      <button type="submit">Login</button>
+
+      <p class="error" *ngIf="errorMsg">{{ errorMsg }}</p>
+    </form>
+  </div>
+</div>
